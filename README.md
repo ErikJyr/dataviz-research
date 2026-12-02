@@ -38,18 +38,3 @@ Pange kirja tiimiliikmed, vaadatud andmeallikad ning esialgne teema koos võimal
 ## Edaspidi
 
 Valige uurimiseks andmestik ja täpsustage küsimusi. Töö käigus lisage siia lühidalt, kuidas andmeid uurisite, millised joonised koostasite ja mida tulemustest järeldate.
-
-## Täiendage töö käigus
-
-### Tööjaotus
-
-<!-- Kirjutage üles, kes millise ülesandega tegeleb. -->
-
-| Tiimiliige | Ülesanne |
-| --- | --- |
-| | |
-| | |
-
-### Kasutatud allikad
-
-<!-- Lisage avaldaja, andmestiku või juhendi nimi, link ja vaatamise kuupäev. Andmete juurde märkige ka kasutustingimused või link neile. -->
