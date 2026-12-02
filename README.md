@@ -50,14 +50,6 @@ Valige uurimiseks andmestik ja täpsustage küsimusi. Töö käigus lisage siia 
 | | |
 | | |
 
-### Töökäigu logi
-
-<!-- Lisage iga töökorra lõpus rida. Selgitage tulemuse lahtris, milline otsus sündis või milline fail valmis. -->
-
-| Kuupäev | Tiimiliige | Tegevus | Tulemus |
-| --- | --- | --- | --- |
-| | | | |
-
 ### Kasutatud allikad
 
 <!-- Lisage avaldaja, andmestiku või juhendi nimi, link ja vaatamise kuupäev. Andmete juurde märkige ka kasutustingimused või link neile. -->
