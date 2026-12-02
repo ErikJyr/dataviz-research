@@ -1,6 +1,6 @@
 # Kust leida uurimiseks andmeid?
 
-Valige oma küsimusega seotud allikad. Esimeses tunnis piisab väikesest väljavõttest, kus näete tegelikke väärtusi ja nende tähendust.
+Avage mõni allikas ja vaadake, millised teemad teile huvi pakuvad. Esimeses tunnis piisab väikesest väljavõttest, kus näete tegelikke väärtusi ja nende tähendust.
 
 | Allikas | Kuidas avada andmenäide? | Mida saate uurida? |
 | --- | --- | --- |
@@ -10,10 +10,10 @@ Valige oma küsimusega seotud allikad. Esimeses tunnis piisab väikesest väljav
 
 ## Mida märkida võrdlustabelisse?
 
+Esimeses tunnis lisage [README võrdlustabelisse](README.md#6-kaalutud-andmeallikad) lingid ja paar tähelepanekut andmete sisu kohta. Kui hakkate hiljem andmestikku valima, täiendage võrdlust järgmiste andmetega.
+
 - **Sisu ja vorming.** Sõnastage, mida üks kirje tähistab. Märkige avatud faili või vastuse vorming, näiteks CSV, XLSX või JSON.
 - **Suurus.** Kasutage faili mahtu, andmeridade arvu või teenuse antud kirjete koguarvu. Kirjutage hinnangu juurde ühik ja tehtud valikud. API vastuses võib olla korraga ainult üks lehekülg.
 - **Ligipääsetavus.** Salvestage konkreetse tabeli, faili või päringu link. Kui link avab valikuvormi, pange kirja ka tehtud valikud. Märkige, kas andmed avanesid vabalt või vajasite kontot või API-võtit.
 - **Sobivus.** Nimetage tunnus, millega saate küsimusele vastata, ning kontrollige ajavahemikku, piirkonda ja ühikuid. Lugege avaldaja selgitusi puuduvate väärtuste kohta.
 - **Kasutustingimused.** Otsige litsentsi või kasutustingimuste linki. Kontrollige, kuidas tuleb allikale viidata ja kas võite andmefaili oma repositooriumis jagada.
-
-Kandke võrdlus [README jaotisesse 6](README.md#6-kaalutud-andmeallikad) ja põhjendage valikut jaotises 7.

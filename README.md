@@ -1,22 +1,16 @@
 # TAK25 · Andmeuuring
 
-Kuressaare Ametikool · [Ülesanne ja ajakava](ASSIGNMENT.md) · [Andmeallikad](DATA-SOURCES.md) · [Sõnastik](GLOSSARY.md) · [Andmefailide juhend](data/README.md)
+Kuressaare Ametikool · [Ülesanne](ASSIGNMENT.md) · [Andmeallikad](DATA-SOURCES.md) · [Sõnastik](GLOSSARY.md) · [Andmefailide juhend](data/README.md)
 
 Kasutage tiimi projektikirjeldusena seda faili oma GitHubi koopias (*fork*). Avage fail muutmiseks, et näha iga jaotise all abiküsimusi. Kirjutage vastused kommentaaride alla või tabeli tühjadesse lahtritesse.
 
-## Projekti edenemine
+## Esimene tund · andmestikud ja esialgne teema
 
-- [ ] **Esimene tund:** oleme vaadanud vähemalt kahe allika andmeid ja võrrelnud neid jaotises 6.
-- [ ] **Esimene tund:** uurimiskava on kirjas jaotistes 1–11 ning tööjaotus, esimene logikanne ja allikad jaotistes 16–18.
-- [ ] **Esimene tund:** oleme tutvustanud kava klassile 2–3 minutiga.
-- [ ] **Järgmine õppeplokk:** oleme andmed ette valmistanud ja kirjeldanud töö kordamise samme jaotistes 12–13.
-- [ ] **Järgmine õppeplokk:** oleme kontrollinud tulemusi, lisanud joonised ning vastanud küsimustele jaotistes 14–15.
-
-## Esimene tund · uurimiskava
+Pange kirja tiimiliikmed, vaadatud andmeallikad ning esialgne teema koos võimalike küsimustega. Võrdlustabelis piisab esialgu linkidest ja lühikestest tähelepanekutest. Pealkirja ja küsimusi saate töö käigus täpsustada.
 
 ### 1. Projekti pealkiri
 
-<!-- Pange tööle pealkiri, millest selguvad uuritav nähtus ja võrdluse ulatus. -->
+<!-- Andke projektile esialgne tööpealkiri. -->
 
 ### 2. Tiimiliikmed
 
@@ -24,24 +18,26 @@ Kasutage tiimi projektikirjeldusena seda faili oma GitHubi koopias (*fork*). Ava
 
 ### 3. Uuritav teema
 
-<!-- Mida uurite? Piiritlege teema ajavahemiku, piirkonna või rühmaga. -->
+<!-- Milline teema hakkas teile andmeridu vaadates huvi pakkuma? -->
 
 ### 4. Peamine uurimisküsimus
 
-<!-- Sõnastage üks küsimus, millele saab valitud andmete abil vastata. Mida mõõdate ja võrdlete? -->
+<!-- Mida tahaksite nende andmete põhjal teada saada? Kirjutage üks esialgne küsimus. -->
 
 ### 5. Täiendavad uurimisküsimused
 
-<!-- Lisage vähemalt üks küsimus, mis aitab põhiküsimust täpsustada. -->
+<!-- Pange kirja vähemalt üks võimalik lisaküsimus. -->
 
 ### 6. Kaalutud andmeallikad
 
-<!-- Võrrelge vähemalt kaht allikat. Lisage konkreetse andmestiku link. Märkige, kuidas avasite andmeread, millest suurust hindasite ja millised tunnused sobivad teie küsimusega. -->
+<!-- Lisage vähemalt kahe vaadatud andmeallika lingid. Kirjeldage lühidalt, mida nägite ja mis tundus uurimist väärt. Ülejäänud lahtrid saate täita hiljem. -->
 
 | Allikas | URL | Sisu | Vorming | Ligikaudne suurus | Ligipääsetavus | Sobivus |
 | --- | --- | --- | --- | --- | --- | --- |
 | | | | | | | |
 | | | | | | | |
+
+## Edaspidi · andmestiku valik, analüüs ja tulemused
 
 ### 7. Valitud andmestik
 
@@ -68,8 +64,6 @@ Kasutage tiimi projektikirjeldusena seda faili oma GitHubi koopias (*fork*). Ava
 
 <!-- Millist küsimust iga joonis selgitab? Nimetage joonise liik, telgedel näidatavad tunnused ja nende ühikud. -->
 
-## Järgmine õppeplokk · teostus ja tulemused
-
 ### 12. Andmete hankimine ja ettevalmistamine
 
 <!-- Kust ja millal saite andmed? Kirjutage üles allalaadimise valikud, puhastamise sammud ning kirjete arv enne ja pärast puhastamist. -->
@@ -86,11 +80,11 @@ Kasutage tiimi projektikirjeldusena seda faili oma GitHubi koopias (*fork*). Ava
 
 <!-- Vastake põhiküsimusele ja lisaküsimustele. Millised arvud teie vastust toetavad? Milline piirang mõjutab järeldust kõige rohkem? -->
 
-## Mõlemad etapid · alustage esimeses tunnis ja täiendage töö käigus
+## Täiendage töö käigus
 
 ### 16. Tööjaotus
 
-<!-- Kes mille eest esimeses tunnis vastutab? Uuendage tööjaotust järgmise õppeploki alguses. -->
+<!-- Kirjutage üles, kes millise ülesandega tegeleb. -->
 
 | Tiimiliige | Ülesanne |
 | --- | --- |
