@@ -1,8 +1,8 @@
 # Andmeuuring
 
-[Ülesanne](ASSIGNMENT.md) · [Andmeallikad](DATA-SOURCES.md) · [Sõnastik](GLOSSARY.md) · [Andmefailide juhend](data/README.md)
+[Ülesanded](assignments/README.md) · [Andmeallikad](DATA-SOURCES.md) · [Sõnastik](GLOSSARY.md) · [Andmefailide juhend](data/README.md)
 
-Kasutage tiimi projektikirjeldusena seda faili oma GitHubi koopias (*fork*). Avage fail muutmiseks, et näha iga jaotise all abiküsimusi. Kirjutage vastused kommentaaride alla või tabeli tühjadesse lahtritesse.
+Kasutage tiimi projektikirjeldusena seda faili oma GitHubi koopias (*fork*). Avage fail muutmiseks, et näha iga jaotise all abiküsimusi. Kirjutage vastused kommentaaride alla.
 
 ## Alustuseks · andmestikud ja esialgne teema
 
