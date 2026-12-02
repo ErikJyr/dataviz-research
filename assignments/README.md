@@ -1,3 +1,3 @@
 # Ülesanded
 
-- [Avalike andmete uurimine](public-data-research.md)
+1. [Avalike andmete uurimine](public-data-research.md)
