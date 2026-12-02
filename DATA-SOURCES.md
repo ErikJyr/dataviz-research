@@ -2,6 +2,19 @@
 
 Avage mõni allikas ja vaadake, millised teemad teile huvi pakuvad. Alustuseks piisab väikesest väljavõttest, kus näete tegelikke väärtusi ja nende tähendust.
 
+## Portaalid andmestike otsimiseks
+
+| Andmeallikas | Mida sealt leida? |
+| --- | --- |
+| [Eesti andmete teabevärav](https://andmed.eesti.ee/datasets?type=ALL) | Eesti avaliku sektori andmestikud, sealhulgas registrid ja andmeteenused. |
+| [Statistikaamet](https://andmed.stat.ee/et/stat) | Eesti rahvastiku, majanduse, palkade ja hariduse statistika ning piirkondlikud võrdlused. |
+| [Keskkonnaportaal](https://keskkonnaportaal.ee/et/avaandmed/avaandmete-allalaadija) | Ilma- ja keskkonnaandmed, mida saab alla laadida muu hulgas CSV-vormingus. |
+| [Eurostat](https://ec.europa.eu/eurostat/data/database) | Euroopa riikide võrreldavad näitajad ja pikad aegread. Andmeid saab küsida ka rakendusliidese (API) kaudu. |
+| [Our World in Data](https://ourworldindata.org/) | Ülemaailmsed arengunäitajad koos graafikute ja CSV-vormingus allalaaditavate andmetega. |
+| [World Bank Open Data](https://data.worldbank.org/) | Riikide majandus- ja arengunäitajad, mida saab alla laadida või API kaudu küsida. |
+
+## Näidisandmestikud
+
 | Allikas | Kuidas avada andmenäide? | Mida saate uurida? |
 | --- | --- | --- |
 | [Statistikaamet · rahvastikutabel RV022U](https://andmed.stat.ee/et/stat/rahvastik__rahvastikunaitajad-ja-koosseis__rahvaarv-ja-rahvastiku-koosseis/RV022U) | Valige paar aastat ja Saare maakond ning kuvage tabel. Võrrelge valikuid „Vanuserühmad kokku” ja „0–4”. Tulemuse saate salvestada CSV-vormingus. | Maakonna elanike arv 1. jaanuaril. Vanuserühmade võrdlemisel jätke koguarv eraldi, et samu inimesi ei loendataks kaks korda. |
