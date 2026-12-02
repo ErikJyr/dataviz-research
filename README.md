@@ -1,10 +1,10 @@
-# TAK25 · Andmeuuring
+# Andmeuuring
 
-Kuressaare Ametikool · [Ülesanne](ASSIGNMENT.md) · [Andmeallikad](DATA-SOURCES.md) · [Sõnastik](GLOSSARY.md) · [Andmefailide juhend](data/README.md)
+[Ülesanne](ASSIGNMENT.md) · [Andmeallikad](DATA-SOURCES.md) · [Sõnastik](GLOSSARY.md) · [Andmefailide juhend](data/README.md)
 
 Kasutage tiimi projektikirjeldusena seda faili oma GitHubi koopias (*fork*). Avage fail muutmiseks, et näha iga jaotise all abiküsimusi. Kirjutage vastused kommentaaride alla või tabeli tühjadesse lahtritesse.
 
-## Esimene tund · andmestikud ja esialgne teema
+## Alustuseks · andmestikud ja esialgne teema
 
 Pange kirja tiimiliikmed, vaadatud andmeallikad ning esialgne teema koos võimalike küsimustega. Võrdlustabelis piisab esialgu linkidest ja lühikestest tähelepanekutest. Pealkirja ja küsimusi saate töö käigus täpsustada.
 

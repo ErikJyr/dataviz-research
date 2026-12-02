@@ -1,6 +1,6 @@
 # Kust leida uurimiseks andmeid?
 
-Avage mõni allikas ja vaadake, millised teemad teile huvi pakuvad. Esimeses tunnis piisab väikesest väljavõttest, kus näete tegelikke väärtusi ja nende tähendust.
+Avage mõni allikas ja vaadake, millised teemad teile huvi pakuvad. Alustuseks piisab väikesest väljavõttest, kus näete tegelikke väärtusi ja nende tähendust.
 
 | Allikas | Kuidas avada andmenäide? | Mida saate uurida? |
 | --- | --- | --- |
@@ -10,7 +10,7 @@ Avage mõni allikas ja vaadake, millised teemad teile huvi pakuvad. Esimeses tun
 
 ## Mida märkida võrdlustabelisse?
 
-Esimeses tunnis lisage [README võrdlustabelisse](README.md#6-kaalutud-andmeallikad) lingid ja paar tähelepanekut andmete sisu kohta. Kui hakkate hiljem andmestikku valima, täiendage võrdlust järgmiste andmetega.
+Andmestikega tutvudes lisage [README võrdlustabelisse](README.md#6-kaalutud-andmeallikad) lingid ja paar tähelepanekut andmete sisu kohta. Kui hakkate hiljem andmestikku valima, täiendage võrdlust järgmiste andmetega.
 
 - **Sisu ja vorming.** Sõnastage, mida üks kirje tähistab. Märkige avatud faili või vastuse vorming, näiteks CSV, XLSX või JSON.
 - **Suurus.** Kasutage faili mahtu, andmeridade arvu või teenuse antud kirjete koguarvu. Kirjutage hinnangu juurde ühik ja tehtud valikud. API vastuses võib olla korraga ainult üks lehekülg.

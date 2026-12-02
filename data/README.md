@@ -1,8 +1,8 @@
 # Andmefailid
 
-Esimeses tunnis avage kummastki allikast väike andmenäide ning kirjeldage seda [projekti README-s](../README.md). Faili lisamine repositooriumisse jääb järgmisse õppeplokki.
+Andmeallikatega tutvudes piisab sellest, kui avate kummastki allikast mõne kirje ja panete tähelepanekud kirja [projekti README-s](../README.md).
 
-## Järgmises õppeplokis
+## Töö valitud andmestikuga
 
 1. Hoidke allalaaditud algandmed oma arvutis kataloogis `data/raw/`. Tehke puhastamiseks töökoopia kataloogi `data/processed/`. Looge need kataloogid siis, kui neid vajate.
 2. Kasutage kirjeldavaid ingliskeelseid failinimesid, näiteks `population-by-county-2024.csv`. Projekti `.gitignore` jätab mõlemad andmekataloogid Gitist välja.
