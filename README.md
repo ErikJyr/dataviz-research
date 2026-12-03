@@ -24,11 +24,11 @@ Kevin Sepp
 
 ### 4. Peamine uurimisküsimus
 
-<!-- Mida tahaksite nende andmete põhjal teada saada? Kirjutage üks esialgne küsimus. -->
-
+Inimeste elu Eestis.
 ### 5. Täiendavad uurimisküsimused
 
-<!-- Pange kirja vähemalt üks võimalik lisaküsimus. -->
+Tesla laadimis jaamad, Inimeste õnnelikus elukoha kohta, Tee turvalisus ja selle peal juhtumid.
+
 
 ### 6. Kaalutud andmeallikad
 
