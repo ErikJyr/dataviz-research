@@ -10,7 +10,7 @@ Pange kirja tiimiliikmed, vaadatud andmeallikad ning esialgne teema koos võimal
 
 ### 1. Projekti pealkiri
 
-<!-- Andke projektile esialgne tööpealkiri. -->
+Eesti andmed
 
 ### 2. Tiimiliikmed
 
@@ -34,7 +34,7 @@ Kevin Sepp
 
 <!-- Asendage näidisread vähemalt kahe vaadatud andmeallika nime ja URL-iga. -->
 
-- Allika nimi – URL
+https://andmed.eesti.ee/data-service/de3ba1eb-569f-41d5-b739-55bd314b9539?type=ALL&sort=createdAt&sortOrder=DESC
 - Allika nimi – URL
 
 ## Edaspidi
