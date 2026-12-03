@@ -20,7 +20,7 @@ Kevin Sepp
 
 ### 3. Uuritav teema
 
-<!-- Milline teema hakkas teile andmeridu vaadates huvi pakkuma? -->
+Kus inimesed elada tahaksid, eraldi on välja toodud nii mehed ja naised. 
 
 ### 4. Peamine uurimisküsimus
 
