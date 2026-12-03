@@ -14,7 +14,9 @@ Pange kirja tiimiliikmed, vaadatud andmeallikad ning esialgne teema koos võimal
 
 ### 2. Tiimiliikmed
 
-<!-- Kirjutage siia oma 2–3 tiimiliikme nimed. -->
+Erik Jürgenstein
+Mattias Raudsepp
+Kevin Sepp
 
 ### 3. Uuritav teema
 
