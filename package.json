@@ -1,0 +1,16 @@
+{
+  "name": "estonia-open-data-explorer",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite --config vite.config.js --strictPort"
+  },
+  "devDependencies": {
+    "typescript": "^7.0.2",
+    "vite": "^6.4.1"
+  },
+  "dependencies": {
+    "zod": "^4.6.7"
+  }
+}

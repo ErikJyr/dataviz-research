@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Estonia in numbers</title>
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <script type="module" crossorigin src="/assets/index-BC_fZ28f.js"></script>
+  <link rel="stylesheet" crossorigin href="/assets/index-Vb9riDeo.css">
+</head>
+<body>
+  <main>
+    <header><span class="eyebrow">Estonia / Open data observatory</span><h1>A closer look<br>at life in Estonia.</h1><p>Housing, mobility, births and road safety, explored through the numbers behind the open data catalog.</p></header>
+    <section class="panel" aria-labelledby="housing-title">
+      <div class="section-heading"><div><span class="eyebrow">01 / People & places · 2024–2025 survey</span><h2 id="housing-title">How happy are people with their housing?</h2></div><button id="housing-refresh" type="button">Refresh housing</button></div>
+      <p class="intro">Compare average satisfaction and the share of respondents giving each score. Choose a population group to explore the differences.</p>
+      <div class="controls"><label for="housing-sex">Respondents<select id="housing-sex" disabled></select></label></div>
+      <p id="housing-status" class="status" role="status">Loading survey observations…</p>
+      <div id="housing-content" hidden>
+        <div class="chart-grid"><div><h3>Average housing satisfaction</h3><p class="caption">Points on a 0–10 scale · bars start at zero</p><div id="housing-means" class="bars"></div><div class="axis"><span>0</span><span>5</span><span>10</span></div></div><div><h3>How the scores are distributed</h3><p class="caption">Share of respondents (%)</p><div id="housing-distribution" class="bars"></div><div class="legend"><span><i class="score-1"></i>0–3 points</span><span><i class="score-2"></i>4–7</span><span><i class="score-3"></i>8–9</span><span><i class="score-4"></i>10</span></div></div></div>
+        <details><summary>See all housing values</summary><div class="table-scroll"><table><caption>Housing satisfaction by settlement type</caption><thead><tr><th scope="col">Settlement type</th><th scope="col">Mean / 10</th><th scope="col">0–3 (%)</th><th scope="col">4–7 (%)</th><th scope="col">8–9 (%)</th><th scope="col">10 (%)</th></tr></thead><tbody id="housing-table"></tbody></table></div></details>
+      </div>
+      <p class="source">Source: TAI health statistics API, table <a href="https://statistika.tai.ee/api/v1/en/Andmebaas/05Uuringud/11EPSU/26Eluasemetingimused/EPSU2724.px">EPSU2724</a>. Data provider: Tallinn University Estonian Demographic Center, Estonian Family and Fertility Survey 2024/2025. Percentages may not sum to 100 due to rounding. These are survey estimates; small differences are not evidence of statistical significance.</p>
+    </section>
+    <section class="panel" aria-labelledby="charging-title">
+      <div class="section-heading"><div><span class="eyebrow">02 / Mobility · live infrastructure feed</span><h2 id="charging-title">Where can you plug in?</h2></div><button id="charging-refresh" type="button">Refresh charging</button></div>
+      <p class="intro">Tesla’s published Estonian charging locations. Counts and ratings describe infrastructure, with no claim about current availability.</p>
+      <p id="charging-status" class="status" role="status">Loading charging locations…</p>
+      <div id="charging-content" hidden><div id="charging-stats" class="stats"></div><h3>Charging points by location</h3><p class="caption">Number of refill points reported per site · bars start at zero</p><div id="charging-chart" class="bars"></div><div class="table-scroll"><table><caption>Charging site details</caption><thead><tr><th scope="col">Location</th><th scope="col">Address</th><th scope="col">Points</th><th scope="col">Maximum station rating</th><th scope="col">Latitude, longitude</th></tr></thead><tbody id="charging-table"></tbody></table></div></div>
+      <p class="source">Source: <a href="https://charging-roaming-data.tesla.com/reporting/datex/ee/locations">Tesla AFIR / DATEX feed</a>, discovered through the Estonian Open Data Gateway. Covers Tesla only. Power is the highest station rating at each site, not available site capacity. Feed refresh does not imply the physical infrastructure changed.</p>
+    </section>
+    <section class="panel" aria-labelledby="births-title">
+      <div class="section-heading"><div><span class="eyebrow">03 / Demography · annual register data</span><h2 id="births-title">How are birth numbers changing?</h2></div><button id="births-refresh" type="button">Refresh births</button></div>
+      <p class="intro">Live births recorded by the Estonian Medical Birth Register. Follow the long-term trend and compare the latest annual count with the previous year.</p>
+      <p id="births-status" class="status" role="status">Loading historical birth counts…</p>
+      <div id="births-content" hidden><div id="births-stats" class="stats"></div><h3>Annual live births</h3><p class="caption">Registered live births · count · vertical axis starts at zero</p><div id="births-chart"></div><details><summary>See all annual birth counts</summary><div id="births-table" class="table-scroll"></div></details></div>
+      <p class="source">Source: TAI API, <a href="https://statistika.tai.ee/api/v1/en/Andmebaas/01Rahvastik/02Synnid/SR001.px">SR001</a>, Estonian Medical Birth Register. Excludes years marked with an asterisk in the source (partial or provisional periods). Counts registered births, not fertility rates; this series may differ from Statistics Estonia’s resident-population figures.</p>
+    </section>
+    <section class="panel" aria-labelledby="traffic-title">
+      <div class="section-heading"><div><span class="eyebrow">04 / Road safety · national & county data</span><h2 id="traffic-title">What is happening on Estonia’s roads?</h2></div><button id="traffic-refresh" type="button">Refresh road safety</button></div>
+      <p class="intro">Explore accidents involving casualties, people injured, or fatalities. Compare the national trend with county counts for a selected year.</p>
+      <div class="controls"><label for="traffic-indicator">Measure<select id="traffic-indicator" disabled></select></label><label for="traffic-year">County comparison year<select id="traffic-year" disabled></select></label></div>
+      <p id="traffic-status" class="status" role="status">Loading road-safety observations…</p>
+      <div id="traffic-content" hidden><h3 id="traffic-trend-title">National annual counts</h3><p class="caption">Count · vertical axis starts at zero</p><div id="traffic-trend"></div><details><summary>See national annual values</summary><div id="traffic-trend-table" class="table-scroll"></div></details><h3 id="traffic-counties-title">County comparison</h3><p class="caption">Counts, highest first · not adjusted for population or traffic volume</p><div id="traffic-counties" class="bars county-bars"></div></div>
+      <p class="source">Source: Estonian Transport Administration via TAI API, <a href="https://statistika.tai.ee/api/v1/en/Andmebaas/07Terviseprofiilid/02MKKOV/LO01.px">LO01</a>. Uses the source’s administrative division as at 1 January 2018. National counts include unknown counties; the county chart excludes that category. Higher counts do not directly indicate greater individual risk.</p>
+    </section>
+    <footer>Direct observations from the publishers’ APIs. <a href="https://andmed.eesti.ee">Discovered through andmed.eesti.ee ↗</a></footer>
+  </main>
+</body>
+</html>
